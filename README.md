@@ -9,7 +9,7 @@
 
 Built with Claude: Japan 2026（テーマ1「あなたにしかない深さを。」）の応募作品です。
 
-[![紹介動画（3分23秒）を YouTube で見る](docs/demo-thumbnail.jpg)](https://youtu.be/LI1sQwwy-dQ)
+[![紹介動画（3分23秒）を YouTube で見る](docs/demo-thumbnail.jpg)](https://youtu.be/1CPkY0bv9kU)
 
 画像をタップすると YouTube に遷移します（紹介動画、3分23秒）。
 
@@ -248,7 +248,7 @@ npm run dev
 
 ## リンク
 
-- 紹介動画（3分23秒）: https://youtu.be/LI1sQwwy-dQ
+- 紹介動画（3分23秒）: https://youtu.be/1CPkY0bv9kU
 - ハッカソンの審査に使ったデモ動画（3分）: https://youtu.be/X2Sa98rsY2s
 - デモ: https://senpai-note.vercel.app （合言葉が必要です）
 - データはすべて架空の「若葉祭実行委員会 総務局」です（Slack 68件・Drive 5件・Notion 3件）
